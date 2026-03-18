@@ -406,3 +406,13 @@ CREATE TABLE probability_forecasts (
 2026-03-18 20:35:22,551 [INFO] sqlalchemy.engine.Engine: COMMIT
 2026-03-18 20:35:22,552 [INFO] app.main: ✅ Database initialized
 2026-03-18 20:35:22,552 [INFO] app.main: ✅ Background data refresh started
+2026-03-18 20:43:39,133 [WARNING] app.adapters.yfinance_adapter: No network connectivity - using fallback data
+2026-03-18 20:43:39,140 [ERROR] app.adapters.yfinance_adapter: Error fetching info: Failed to perform, curl: (56) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-03-18 20:43:39,147 [ERROR] yfinance: Failed to get ticker 'UPST' reason: Failed to perform, curl: (56) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-03-18 20:43:39,147 [ERROR] app.adapters.yfinance_adapter: Error fetching history 1y/1d: argument of type 'NoneType' is not iterable
+2026-03-18 20:43:39,170 [ERROR] app.adapters.yfinance_adapter: Error fetching options chain: Failed to perform, curl: (56) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-03-18 20:43:42,226 [WARNING] app.adapters.yfinance_adapter: No network connectivity - using fallback data
+2026-03-18 20:43:42,232 [ERROR] app.adapters.yfinance_adapter: Error fetching info: Failed to perform, curl: (56) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-03-18 20:43:42,237 [ERROR] yfinance: Failed to get ticker 'UPST' reason: Failed to perform, curl: (56) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-03-18 20:43:42,237 [ERROR] app.adapters.yfinance_adapter: Error fetching history 1y/1d: argument of type 'NoneType' is not iterable
+2026-03-18 20:43:42,263 [ERROR] app.adapters.yfinance_adapter: Error fetching options chain: Failed to perform, curl: (56) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
