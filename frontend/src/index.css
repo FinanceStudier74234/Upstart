@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body, #root {
+    height: 100%;
+    background-color: #0a0e1a;
+    color: #f0f4ff;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0f1526;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a3f6f;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3b5998;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-background-card border border-border-default rounded-xl p-4;
+  }
+
+  .card-header {
+    @apply text-xs font-semibold text-text-secondary uppercase tracking-wider mb-3;
+  }
+
+  .metric-value {
+    @apply text-2xl font-bold text-text-primary font-mono;
+  }
+
+  .metric-label {
+    @apply text-xs text-text-muted uppercase tracking-wide;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium;
+  }
+
+  .badge-bullish {
+    @apply badge bg-accent-green/20 text-accent-green;
+  }
+
+  .badge-bearish {
+    @apply badge bg-accent-red/20 text-accent-red;
+  }
+
+  .badge-neutral {
+    @apply badge bg-text-muted/20 text-text-secondary;
+  }
+
+  .badge-warning {
+    @apply badge bg-accent-yellow/20 text-accent-yellow;
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium text-sm transition-all duration-200 cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply btn bg-accent-blue text-white hover:bg-blue-700;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-text-secondary hover:bg-background-hover hover:text-text-primary;
+  }
+
+  .tab {
+    @apply px-4 py-2 text-sm font-medium text-text-muted cursor-pointer border-b-2 border-transparent
+           hover:text-text-primary hover:border-accent-blue/50 transition-all duration-200;
+  }
+
+  .tab-active {
+    @apply tab text-accent-blue border-accent-blue;
+  }
+
+  .signal-dot {
+    @apply inline-block w-2 h-2 rounded-full;
+  }
+
+  .signal-bullish { @apply signal-dot bg-accent-green; }
+  .signal-bearish { @apply signal-dot bg-accent-red; }
+  .signal-neutral { @apply signal-dot bg-text-muted; }
+  .signal-warning { @apply signal-dot bg-accent-yellow; }
+
+  .score-bar {
+    @apply h-2 rounded-full bg-border-default overflow-hidden;
+  }
+
+  .score-bar-fill {
+    @apply h-full rounded-full transition-all duration-700;
+  }
+
+  .loading-shimmer {
+    @apply animate-pulse bg-background-hover rounded;
+  }
+
+  .data-stale {
+    @apply opacity-60 border-accent-yellow/30;
+  }
+}
+
+@layer utilities {
+  .text-bullish { @apply text-accent-green; }
+  .text-bearish { @apply text-accent-red; }
+  .text-warning { @apply text-accent-yellow; }
+
+  .bg-bullish { @apply bg-accent-green/10; }
+  .bg-bearish { @apply bg-accent-red/10; }
+  .bg-warning { @apply bg-accent-yellow/10; }
+
+  .border-bullish { @apply border-accent-green/30; }
+  .border-bearish { @apply border-accent-red/30; }
+  .border-warning { @apply border-accent-yellow/30; }
+
+  .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+  .grid-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+}
